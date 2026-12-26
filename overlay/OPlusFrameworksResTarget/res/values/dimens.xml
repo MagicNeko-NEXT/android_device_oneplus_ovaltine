@@ -12,8 +12,8 @@
     <dimen name="status_bar_height_portrait">110.0px</dimen>
     <dimen name="status_bar_height_landscape">110.0px</dimen>
 
-    <!-- for 20dp of padding at 3.5px/dp at default density -->
-    <dimen name="rounded_corner_content_padding">50px</dimen>
+    <!-- 24dp of padding at 3.0px/dp (480dpi) to clear the 97px corner mask -->
+    <dimen name="rounded_corner_content_padding">72px</dimen>
 
     <!-- Default radius of the software rounded corners. -->
     <dimen name="rounded_corner_radius">50px</dimen>
