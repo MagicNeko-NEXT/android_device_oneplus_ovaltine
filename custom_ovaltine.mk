@@ -29,3 +29,12 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceProduct=CPH2415 \
     SystemDevice=OP5552L1 \
     SystemName=CPH2415
+
+# Ship Updater (including local update) on unofficial/test builds
+ifneq ($(IS_OFFICIAL),true)
+PRODUCT_PACKAGES += \
+    Updater
+
+PRODUCT_COPY_FILES += \
+    vendor/custom/config/permissions/privapp-permissions-custom.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-custom.xml
+endif
