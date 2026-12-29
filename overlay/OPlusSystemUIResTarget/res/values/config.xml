@@ -6,5 +6,40 @@
 <resources>
 
     <!-- Whether to enable framework dimming for UDFPS -->
-    <bool name="config_udfpsFrameworkDimming">false</bool>
+    <bool name="config_udfpsFrameworkDimming">true</bool>
+
+    <!--
+        BOE RM692E5 (oplus,ofp-fp-type = 0x08, global HBM without local HBM)
+        dimming LUT derived from panel DTSI oplus,dsi-ofp-brightness, with
+        sqrt(alpha/255)*255 compensation because SystemUI UdfpsHelper applies
+        the alpha to both view.alpha and WindowManager.LayoutParams.alpha.
+    -->
+    <string-array name="config_udfpsDimmingBrightnessAlphaArray" translatable="false">
+        <item>3,247</item>
+        <item>36,246</item>
+        <item>60,245</item>
+        <item>90,245</item>
+        <item>140,244</item>
+        <item>200,243</item>
+        <item>300,241</item>
+        <item>458,239</item>
+        <item>605,236</item>
+        <item>743,230</item>
+        <item>912,226</item>
+        <item>1062,221</item>
+        <item>1187,215</item>
+        <item>1393,202</item>
+        <item>1611,199</item>
+        <item>1787,193</item>
+        <item>2000,188</item>
+        <item>2200,181</item>
+        <item>2400,169</item>
+        <item>2600,156</item>
+        <item>2800,143</item>
+        <item>3000,137</item>
+        <item>3200,128</item>
+        <item>3400,117</item>
+        <item>3515,108</item>
+        <item>4095,0</item>
+    </string-array>
 </resources>
