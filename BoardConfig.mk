@@ -9,6 +9,9 @@ include device/oneplus/sm8450-common/BoardConfigCommon.mk
 
 DEVICE_PATH := device/oneplus/ovaltine
 
+# Assert
+TARGET_OTA_ASSERT_DEVICE := ovaltine,OP5551L1,OP5552L1
+
 # HIDL
 # 10T has two HIDL HALs, eSE/NFC and qti esepowermanager;
 # sm8450-common's vintf/manifest.xml doesn't declare them, so the device must add them.
