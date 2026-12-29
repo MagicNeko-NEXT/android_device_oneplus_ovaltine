@@ -9,34 +9,67 @@
     </densityMapping>
     <screenBrightnessMap>
         <point>
-            <value>0</value>
+            <value>0.0</value>
             <nits>2.2</nits>
         </point>
         <point>
-            <value>0.151</value>
-            <nits>21.2</nits>
+            <value>0.049</value>
+            <nits>4.0</nits>
         </point>
         <point>
-            <value>0.31</value>
-            <nits>104.5</nits>
+            <value>0.112</value>
+            <nits>7.5</nits>
         </point>
         <point>
-            <value>0.454</value>
-            <nits>242.0</nits>
+            <value>0.148</value>
+            <nits>10.5</nits>
         </point>
         <point>
-            <value>0.62</value>
-            <nits>481.7</nits>
+            <value>0.181</value>
+            <nits>20.0</nits>
+        </point>
+        <point>
+            <value>0.259</value>
+            <nits>37.0</nits>
+        </point>
+        <point>
+            <value>0.290</value>
+            <nits>50.0</nits>
+        </point>
+        <point>
+            <value>0.400</value>
+            <nits>100.0</nits>
+        </point>
+        <point>
+            <value>0.488</value>
+            <nits>140.0</nits>
+        </point>
+        <point>
+            <value>0.586</value>
+            <nits>220.0</nits>
+        </point>
+        <point>
+            <value>0.684</value>
+            <nits>340.0</nits>
+        </point>
+        <point>
+            <value>0.781</value>
+            <nits>410.0</nits>
+        </point>
+        <point>
+            <value>0.8584</value>
+            <nits>500.0</nits>
         </point>
         <point>
             <value>1.0</value>
             <nits>800.0</nits>
         </point>
     </screenBrightnessMap>
+    <screenBrightnessDefault>0.40</screenBrightnessDefault>
     <highBrightnessMode enabled="true">
-        <transitionPoint>0.62</transitionPoint>
+        <transitionPoint>0.8584</transitionPoint>
         <minimumHdrPercentOfScreen>0.1</minimumHdrPercentOfScreen>
-        <minimumLux>10100</minimumLux>
+        <minimumLux>10000</minimumLux>
         <timing>
             <timeWindowSecs>1800</timeWindowSecs>
             <timeMaxSecs>300</timeMaxSecs>
@@ -53,10 +86,54 @@
             </point>
         </sdrHdrRatioMap>
     </highBrightnessMode>
-    <screenBrightnessRampFastDecrease>0.06</screenBrightnessRampFastDecrease>
-    <screenBrightnessRampFastIncrease>0.06</screenBrightnessRampFastIncrease>
-    <screenBrightnessRampSlowDecrease>0.04</screenBrightnessRampSlowDecrease>
-    <screenBrightnessRampSlowIncrease>0.04</screenBrightnessRampSlowIncrease>
-    <screenBrightnessRampIncreaseMaxMillis>3000</screenBrightnessRampIncreaseMaxMillis>
+    <autoBrightness enabled="true">
+        <brighteningLightDebounceMillis>1200</brighteningLightDebounceMillis>
+        <darkeningLightDebounceMillis>3500</darkeningLightDebounceMillis>
+        <brighteningLightDebounceIdleMillis>1500</brighteningLightDebounceIdleMillis>
+        <darkeningLightDebounceIdleMillis>4000</darkeningLightDebounceIdleMillis>
+    </autoBrightness>
+    <screenBrightnessRampFastDecrease>0.6</screenBrightnessRampFastDecrease>
+    <screenBrightnessRampFastIncrease>0.6</screenBrightnessRampFastIncrease>
+    <screenBrightnessRampSlowDecrease>0.25</screenBrightnessRampSlowDecrease>
+    <screenBrightnessRampSlowIncrease>0.25</screenBrightnessRampSlowIncrease>
+    <screenBrightnessRampIncreaseMaxMillis>2500</screenBrightnessRampIncreaseMaxMillis>
     <screenBrightnessRampDecreaseMaxMillis>3000</screenBrightnessRampDecreaseMaxMillis>
+    <ambientLightHorizonLong>10000</ambientLightHorizonLong>
+    <ambientLightHorizonShort>2000</ambientLightHorizonShort>
+    <ambientBrightnessChangeThresholds>
+        <brighteningThresholds>
+            <minimum>5</minimum>
+            <brightnessThresholdPoints>
+                <brightnessThresholdPoint>
+                    <threshold>0</threshold>
+                    <percentage>60</percentage>
+                </brightnessThresholdPoint>
+                <brightnessThresholdPoint>
+                    <threshold>10</threshold>
+                    <percentage>30</percentage>
+                </brightnessThresholdPoint>
+                <brightnessThresholdPoint>
+                    <threshold>100</threshold>
+                    <percentage>20</percentage>
+                </brightnessThresholdPoint>
+            </brightnessThresholdPoints>
+        </brighteningThresholds>
+        <darkeningThresholds>
+            <minimum>5</minimum>
+            <brightnessThresholdPoints>
+                <brightnessThresholdPoint>
+                    <threshold>0</threshold>
+                    <percentage>60</percentage>
+                </brightnessThresholdPoint>
+                <brightnessThresholdPoint>
+                    <threshold>10</threshold>
+                    <percentage>35</percentage>
+                </brightnessThresholdPoint>
+                <brightnessThresholdPoint>
+                    <threshold>100</threshold>
+                    <percentage>25</percentage>
+                </brightnessThresholdPoint>
+            </brightnessThresholdPoints>
+        </darkeningThresholds>
+    </ambientBrightnessChangeThresholds>
 </displayConfiguration>

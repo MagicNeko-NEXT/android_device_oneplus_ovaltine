@@ -36,6 +36,9 @@ TARGET_SCREEN_WIDTH := 1080
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/display_id_4630947180710147970.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630947180710147970.xml
 
+PRODUCT_SYSTEM_PROPERTIES += \
+    sys.brightness.disable_gamma_conversion=true
+
 # oplus_udfps is declared as bool_variables in the qtidisplay namespace → soong_config_set_bool is required
 # (the wly tree uses soong_config_set, the string form, which doesn't match the bool declaration; don't copy it)
 $(call soong_config_set_bool,qtidisplay,oplus_udfps,true)

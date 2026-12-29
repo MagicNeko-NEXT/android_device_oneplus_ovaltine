@@ -18,6 +18,7 @@
     <integer-array name="config_ambientBrighteningThresholds">
         <item>600</item>
         <item>300</item>
+        <item>200</item>
     </integer-array>
 
     <!-- Array of hysteresis constraint values for darkening, represented as tenths of a
@@ -28,7 +29,8 @@
          description for how the constraint value is chosen. -->
     <integer-array name="config_ambientDarkeningThresholds">
         <item>600</item>
-        <item>300</item>
+        <item>350</item>
+        <item>250</item>
     </integer-array>
 
     <!-- Array of screen brightness threshold values. This is used for determining hysteresis
@@ -44,6 +46,7 @@
          level[MAX] <= value             MAX+1 -->
     <integer-array name="config_ambientThresholdLevels">
         <item>10</item>
+        <item>100</item>
     </integer-array>
 
     <!-- Array of hysteresis constraint values for brightening, represented as tenths of a
@@ -88,62 +91,30 @@
          Must be overridden in platform specific overlays -->
     <integer-array name="config_autoBrightnessLevels">
         <item>2</item>
-        <item>4</item>
-        <item>6</item>
-        <item>8</item>
+        <item>5</item>
         <item>10</item>
         <item>15</item>
-        <item>20</item>
         <item>25</item>
-        <item>30</item>
-        <item>35</item>
         <item>40</item>
-        <item>45</item>
-        <item>50</item>
-        <item>55</item>
         <item>60</item>
-        <item>65</item>
-        <item>70</item>
-        <item>75</item>
         <item>80</item>
-        <item>95</item>
         <item>100</item>
-        <item>120</item>
-        <item>140</item>
-        <item>160</item>
-        <item>180</item>
+        <item>150</item>
         <item>200</item>
-        <item>220</item>
-        <item>240</item>
-        <item>260</item>
-        <item>280</item>
         <item>300</item>
-        <item>320</item>
-        <item>340</item>
-        <item>360</item>
-        <item>380</item>
-        <item>400</item>
-        <item>420</item>
-        <item>440</item>
-        <item>460</item>
-        <item>480</item>
         <item>500</item>
-        <item>700</item>
-        <item>900</item>
-        <item>1100</item>
-        <item>1300</item>
+        <item>750</item>
+        <item>1000</item>
         <item>1500</item>
-        <item>1700</item>
-        <item>1900</item>
         <item>2000</item>
-        <item>2500</item>
         <item>3000</item>
-        <item>3500</item>
         <item>4000</item>
-        <item>4500</item>
-        <item>5000</item>
         <item>6000</item>
-        <item>8600</item>
+        <item>8000</item>
+        <item>10000</item>
+        <item>20000</item>
+        <item>40000</item>
+        <item>60000</item>
     </integer-array>
 
     <!-- Array of desired screen brightness in nits corresponding to the lux values
@@ -162,62 +133,30 @@
     <array name="config_autoBrightnessDisplayValuesNits">
         <item>2.5</item>
         <item>10.0</item>
-        <item>18.0</item>
-        <item>23.0</item>
-        <item>29.0</item>
+        <item>22.0</item>
         <item>35.0</item>
         <item>48.0</item>
-        <item>55.0</item>
-        <item>63.0</item>
-        <item>68.0</item>
-        <item>73.0</item>
-        <item>75.0</item>
-        <item>78.0</item>
-        <item>82.0</item>
-        <item>86.0</item>
-        <item>90.0</item>
-        <item>93.0</item>
-        <item>97.0</item>
-        <item>100.0</item>
-        <item>102.0</item>
-        <item>104.0</item>
-        <item>106.0</item>
-        <item>109.0</item>
-        <item>112.0</item>
-        <item>115.0</item>
-        <item>118.0</item>
-        <item>122.0</item>
-        <item>125.0</item>
-        <item>128.0</item>
-        <item>130.0</item>
-        <item>131.0</item>
-        <item>132.0</item>
-        <item>133.0</item>
-        <item>133.0</item>
-        <item>134.0</item>
-        <item>134.0</item>
-        <item>136.0</item>
-        <item>136.0</item>
-        <item>138.0</item>
-        <item>138.0</item>
-        <item>139.0</item>
-        <item>139.0</item>
-        <item>163.0</item>
-        <item>186.0</item>
+        <item>65.0</item>
+        <item>80.0</item>
+        <item>95.0</item>
+        <item>108.0</item>
+        <item>120.0</item>
+        <item>140.0</item>
+        <item>158.0</item>
+        <item>180.0</item>
         <item>210.0</item>
-        <item>220.0</item>
-        <item>235.0</item>
-        <item>255.0</item>
-        <item>270.0</item>
-        <item>280.0</item>
-        <item>290.0</item>
-        <item>310.0</item>
+        <item>240.0</item>
+        <item>265.0</item>
+        <item>300.0</item>
         <item>330.0</item>
-        <item>355.0</item>
-        <item>380.0</item>
-        <item>408.0</item>
-        <item>435.0</item>
+        <item>370.0</item>
+        <item>405.0</item>
+        <item>445.0</item>
+        <item>475.0</item>
         <item>500.0</item>
+        <item>620.0</item>
+        <item>720.0</item>
+        <item>800.0</item>
     </array>
 
     <!-- Screen brightness used to dim the screen when the user activity
@@ -233,7 +172,7 @@
     <!-- Default screen brightness setting set.
          -2 is invalid so setting will resort to int value specified above.
          Must be in the range specified by minimum and maximum. -->
-    <item type="dimen" name="config_screenBrightnessSettingDefaultFloat">0.25006110975</item>
+    <item type="dimen" name="config_screenBrightnessSettingDefaultFloat">0.40000000</item>
 
     <!-- Maximum screen brightness allowed by the power manager.
          -2 is invalid so setting will resort to int value specified above.
@@ -252,8 +191,8 @@
          when adapting to brighter or darker environments.  This parameter controls how quickly
          brightness changes occur in response to an observed change in light level that exceeds the
          hysteresis threshold. -->
-    <integer name="config_autoBrightnessBrighteningLightDebounce">1500</integer>
-    <integer name="config_autoBrightnessDarkeningLightDebounce">1500</integer>
+    <integer name="config_autoBrightnessBrighteningLightDebounce">1200</integer>
+    <integer name="config_autoBrightnessDarkeningLightDebounce">3500</integer>
 
     <!-- Minimum color temperature, in Kelvin, supported by display white balance. -->
     <integer name="config_displayWhiteBalanceColorTemperatureMin">5000</integer>
