@@ -33,8 +33,12 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 # Ship Updater (including local update) on unofficial/test builds
 ifneq ($(IS_OFFICIAL),true)
 PRODUCT_PACKAGES += \
+    OPlusUpdaterResTarget \
     Updater
 
 PRODUCT_COPY_FILES += \
     vendor/custom/config/permissions/privapp-permissions-custom.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-custom.xml
+
+PRODUCT_SYSTEM_PROPERTIES += \
+    net.pixelos.build_type=ci
 endif
