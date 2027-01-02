@@ -115,7 +115,6 @@ blob_fixups: blob_fixups_user_type = {
             'vendor/lib64/com.qualcomm.mcx.policy.mfl.so',
             'vendor/lib64/com.qualcomm.mcx.policy.xr.so',
             'vendor/lib64/com.qualcomm.qti.mcx.usecase.extension.so',
-            'vendor/lib64/hw/camera.qcom.so',
             'vendor/lib64/hw/com.qti.chi.override.so',
             'vendor/lib64/libcamerapostproc.so',
             'vendor/lib64/libcamxcommonutils.so',
@@ -124,6 +123,14 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('vendor.oplus.hardware.commondcs-V1-ndk_platform.so', 'vendor.oplus.hardware.commondcs-V1-ndk.so')
         .replace_needed('vendor.oplus.hardware.osense.client-V1-ndk_platform.so', 'vendor.oplus.hardware.osense.client-V1-ndk.so')
         .replace_needed('vendor.oplus.hardware.performance-V1-ndk_platform.so', 'vendor.oplus.hardware.performance-V1-ndk.so'),
+    'vendor/lib64/hw/camera.qcom.so': blob_fixup()
+        .replace_needed('vendor.oplus.hardware.commondcs-V1-ndk_platform.so', 'vendor.oplus.hardware.commondcs-V1-ndk.so')
+        .replace_needed('vendor.oplus.hardware.osense.client-V1-ndk_platform.so', 'vendor.oplus.hardware.osense.client-V1-ndk.so')
+        .replace_needed('vendor.oplus.hardware.performance-V1-ndk_platform.so', 'vendor.oplus.hardware.performance-V1-ndk.so')
+        .sig_replace(
+            'bf fe 04 71 08 02 00 54 68 0e 15 8b 08 45 40 f9 1f 01 14 eb 81 00 00 54',
+            'bf fe 04 71 08 01 00 54 68 0e 15 8b 08 45 40 f9 1f 01 14 eb 81 00 00 54',
+        ),
     'odm/etc/camera/CameraHWConfiguration.config': blob_fixup()
         .regex_replace('SystemCamera = 0;  0;  0;  1;  0;  1;', 'SystemCamera = 0;  0;  0;  0;  0;  0;'),
     'odm/lib64/libarcsoft_high_dynamic_range_v4.so': blob_fixup()
